@@ -1,0 +1,1607 @@
+[
+ {
+  "id": "club",
+  "name": "Club",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d4",
+  "dmgType": "bludgeoning",
+  "props": [
+   "light"
+  ]
+ },
+ {
+  "id": "dagger",
+  "name": "Dagger",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d4",
+  "dmgType": "piercing",
+  "props": [
+   "finesse",
+   "light",
+   "thrown"
+  ],
+  "note": "thrown 20/60 ft"
+ },
+ {
+  "id": "greatclub",
+  "name": "Greatclub",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d8",
+  "dmgType": "bludgeoning",
+  "props": [
+   "two"
+  ]
+ },
+ {
+  "id": "handaxe",
+  "name": "Handaxe",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d6",
+  "dmgType": "slashing",
+  "props": [
+   "light",
+   "thrown"
+  ],
+  "note": "thrown 20/60 ft"
+ },
+ {
+  "id": "javelin",
+  "name": "Javelin",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d6",
+  "dmgType": "piercing",
+  "props": [
+   "thrown"
+  ],
+  "note": "thrown 30/120 ft"
+ },
+ {
+  "id": "light-hammer",
+  "name": "Light Hammer",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d4",
+  "dmgType": "bludgeoning",
+  "props": [
+   "light",
+   "thrown"
+  ],
+  "note": "thrown 20/60 ft"
+ },
+ {
+  "id": "mace",
+  "name": "Mace",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d6",
+  "dmgType": "bludgeoning",
+  "props": []
+ },
+ {
+  "id": "quarterstaff",
+  "name": "Quarterstaff",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d6",
+  "dmgType": "bludgeoning",
+  "props": [
+   "versatile"
+  ],
+  "note": "versatile 1d8"
+ },
+ {
+  "id": "sickle",
+  "name": "Sickle",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d4",
+  "dmgType": "slashing",
+  "props": [
+   "light"
+  ]
+ },
+ {
+  "id": "spear",
+  "name": "Spear",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d6",
+  "dmgType": "piercing",
+  "props": [
+   "thrown",
+   "versatile"
+  ],
+  "note": "thrown 20/60 ft, versatile 1d8"
+ },
+ {
+  "id": "light-crossbow",
+  "name": "Light Crossbow",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": [
+   "ranged",
+   "two",
+   "loading"
+  ],
+  "note": "range 80/320 ft"
+ },
+ {
+  "id": "dart",
+  "name": "Darts",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d4",
+  "dmgType": "piercing",
+  "props": [
+   "finesse",
+   "thrown"
+  ],
+  "note": "thrown 20/60 ft"
+ },
+ {
+  "id": "shortbow",
+  "name": "Shortbow",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d6",
+  "dmgType": "piercing",
+  "props": [
+   "ranged",
+   "two"
+  ],
+  "note": "range 80/320 ft"
+ },
+ {
+  "id": "sling",
+  "name": "Sling",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d4",
+  "dmgType": "bludgeoning",
+  "props": [
+   "ranged"
+  ],
+  "note": "range 30/120 ft"
+ },
+ {
+  "id": "battleaxe",
+  "name": "Battleaxe",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "slashing",
+  "props": [
+   "versatile"
+  ],
+  "note": "versatile 1d10"
+ },
+ {
+  "id": "flail",
+  "name": "Flail",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "bludgeoning",
+  "props": []
+ },
+ {
+  "id": "glaive",
+  "name": "Glaive",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d10",
+  "dmgType": "slashing",
+  "props": [
+   "two",
+   "reach",
+   "heavy"
+  ],
+  "note": "reach 10 ft"
+ },
+ {
+  "id": "greataxe",
+  "name": "Greataxe",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d12",
+  "dmgType": "slashing",
+  "props": [
+   "two",
+   "heavy"
+  ]
+ },
+ {
+  "id": "greatsword",
+  "name": "Greatsword",
+  "type": "weapon",
+  "category": "martial",
+  "die": "2d6",
+  "dmgType": "slashing",
+  "props": [
+   "two",
+   "heavy"
+  ]
+ },
+ {
+  "id": "halberd",
+  "name": "Halberd",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d10",
+  "dmgType": "slashing",
+  "props": [
+   "two",
+   "reach",
+   "heavy"
+  ],
+  "note": "reach 10 ft"
+ },
+ {
+  "id": "lance",
+  "name": "Lance",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d12",
+  "dmgType": "piercing",
+  "props": [
+   "reach"
+  ],
+  "note": "reach 10 ft"
+ },
+ {
+  "id": "longsword",
+  "name": "Longsword",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "slashing",
+  "props": [
+   "versatile"
+  ],
+  "note": "versatile 1d10"
+ },
+ {
+  "id": "maul",
+  "name": "Maul",
+  "type": "weapon",
+  "category": "martial",
+  "die": "2d6",
+  "dmgType": "bludgeoning",
+  "props": [
+   "two",
+   "heavy"
+  ]
+ },
+ {
+  "id": "morningstar",
+  "name": "Morningstar",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": []
+ },
+ {
+  "id": "pike",
+  "name": "Pike",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d10",
+  "dmgType": "piercing",
+  "props": [
+   "two",
+   "reach",
+   "heavy"
+  ],
+  "note": "reach 10 ft"
+ },
+ {
+  "id": "rapier",
+  "name": "Rapier",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": [
+   "finesse"
+  ]
+ },
+ {
+  "id": "scimitar",
+  "name": "Scimitar",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d6",
+  "dmgType": "slashing",
+  "props": [
+   "finesse",
+   "light"
+  ]
+ },
+ {
+  "id": "shortsword",
+  "name": "Shortsword",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d6",
+  "dmgType": "piercing",
+  "props": [
+   "finesse",
+   "light"
+  ]
+ },
+ {
+  "id": "trident",
+  "name": "Trident",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d6",
+  "dmgType": "piercing",
+  "props": [
+   "thrown",
+   "versatile"
+  ],
+  "note": "thrown 20/60 ft, versatile 1d8"
+ },
+ {
+  "id": "war-pick",
+  "name": "War Pick",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": []
+ },
+ {
+  "id": "warhammer",
+  "name": "Warhammer",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "bludgeoning",
+  "props": [
+   "versatile"
+  ],
+  "note": "versatile 1d10"
+ },
+ {
+  "id": "whip",
+  "name": "Whip",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d4",
+  "dmgType": "slashing",
+  "props": [
+   "finesse",
+   "reach"
+  ],
+  "note": "reach 10 ft"
+ },
+ {
+  "id": "hand-crossbow",
+  "name": "Hand Crossbow",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d6",
+  "dmgType": "piercing",
+  "props": [
+   "ranged",
+   "light",
+   "loading"
+  ],
+  "note": "range 30/120 ft"
+ },
+ {
+  "id": "heavy-crossbow",
+  "name": "Heavy Crossbow",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d10",
+  "dmgType": "piercing",
+  "props": [
+   "ranged",
+   "two",
+   "heavy",
+   "loading"
+  ],
+  "note": "range 100/400 ft"
+ },
+ {
+  "id": "longbow",
+  "name": "Longbow",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": [
+   "ranged",
+   "two",
+   "heavy"
+  ],
+  "note": "range 150/600 ft"
+ },
+ {
+  "id": "padded",
+  "name": "Padded Armor",
+  "type": "armor",
+  "armor": "light",
+  "baseAC": 11,
+  "text": "Disadvantage on Stealth."
+ },
+ {
+  "id": "leather",
+  "name": "Leather Armor",
+  "type": "armor",
+  "armor": "light",
+  "baseAC": 11
+ },
+ {
+  "id": "studded-leather",
+  "name": "Studded Leather",
+  "type": "armor",
+  "armor": "light",
+  "baseAC": 12
+ },
+ {
+  "id": "hide",
+  "name": "Hide Armor",
+  "type": "armor",
+  "armor": "medium",
+  "baseAC": 12
+ },
+ {
+  "id": "chain-shirt",
+  "name": "Chain Shirt",
+  "type": "armor",
+  "armor": "medium",
+  "baseAC": 13
+ },
+ {
+  "id": "scale-mail",
+  "name": "Scale Mail",
+  "type": "armor",
+  "armor": "medium",
+  "baseAC": 14,
+  "text": "Disadvantage on Stealth."
+ },
+ {
+  "id": "breastplate",
+  "name": "Breastplate",
+  "type": "armor",
+  "armor": "medium",
+  "baseAC": 14
+ },
+ {
+  "id": "half-plate",
+  "name": "Half Plate",
+  "type": "armor",
+  "armor": "medium",
+  "baseAC": 15,
+  "text": "Disadvantage on Stealth."
+ },
+ {
+  "id": "ring-mail",
+  "name": "Ring Mail",
+  "type": "armor",
+  "armor": "heavy",
+  "baseAC": 14,
+  "text": "Disadvantage on Stealth."
+ },
+ {
+  "id": "chain-mail",
+  "name": "Chain Mail",
+  "type": "armor",
+  "armor": "heavy",
+  "baseAC": 16,
+  "text": "Disadvantage on Stealth. Needs Str 13."
+ },
+ {
+  "id": "splint",
+  "name": "Splint Armor",
+  "type": "armor",
+  "armor": "heavy",
+  "baseAC": 17,
+  "text": "Disadvantage on Stealth. Needs Str 15."
+ },
+ {
+  "id": "plate",
+  "name": "Plate Armor",
+  "type": "armor",
+  "armor": "heavy",
+  "baseAC": 18,
+  "text": "Disadvantage on Stealth. Needs Str 15."
+ },
+ {
+  "id": "shield",
+  "name": "Shield",
+  "type": "shield",
+  "ac": 2
+ },
+ {
+  "id": "gear-backpack",
+  "name": "Backpack",
+  "type": "gear"
+ },
+ {
+  "id": "gear-bedroll",
+  "name": "Bedroll",
+  "type": "gear"
+ },
+ {
+  "id": "gear-rope-hempen-50-ft",
+  "name": "Rope, hempen (50 ft)",
+  "type": "gear"
+ },
+ {
+  "id": "gear-torch",
+  "name": "Torch",
+  "type": "gear"
+ },
+ {
+  "id": "gear-rations-1-day",
+  "name": "Rations (1 day)",
+  "type": "gear"
+ },
+ {
+  "id": "gear-waterskin",
+  "name": "Waterskin",
+  "type": "gear"
+ },
+ {
+  "id": "gear-tinderbox",
+  "name": "Tinderbox",
+  "type": "gear"
+ },
+ {
+  "id": "gear-crowbar",
+  "name": "Crowbar",
+  "type": "gear"
+ },
+ {
+  "id": "gear-grappling-hook",
+  "name": "Grappling hook",
+  "type": "gear"
+ },
+ {
+  "id": "gear-lantern-hooded",
+  "name": "Lantern, hooded",
+  "type": "gear"
+ },
+ {
+  "id": "gear-oil-flask",
+  "name": "Oil (flask)",
+  "type": "gear"
+ },
+ {
+  "id": "gear-healer-s-kit",
+  "name": "Healer’s kit",
+  "type": "gear"
+ },
+ {
+  "id": "gear-thieves-tools",
+  "name": "Thieves’ tools",
+  "type": "gear"
+ },
+ {
+  "id": "gear-holy-symbol",
+  "name": "Holy symbol",
+  "type": "gear"
+ },
+ {
+  "id": "gear-arcane-focus",
+  "name": "Arcane focus",
+  "type": "gear"
+ },
+ {
+  "id": "gear-component-pouch",
+  "name": "Component pouch",
+  "type": "gear"
+ },
+ {
+  "id": "gear-spellbook",
+  "name": "Spellbook",
+  "type": "gear"
+ },
+ {
+  "id": "gear-druidic-focus",
+  "name": "Druidic focus",
+  "type": "gear"
+ },
+ {
+  "id": "gear-lute",
+  "name": "Lute",
+  "type": "gear"
+ },
+ {
+  "id": "gear-explorer-s-pack",
+  "name": "Explorer’s pack",
+  "type": "gear"
+ },
+ {
+  "id": "gear-dungeoneer-s-pack",
+  "name": "Dungeoneer’s pack",
+  "type": "gear"
+ },
+ {
+  "id": "gear-priest-s-pack",
+  "name": "Priest’s pack",
+  "type": "gear"
+ },
+ {
+  "id": "gear-scholar-s-pack",
+  "name": "Scholar’s pack",
+  "type": "gear"
+ },
+ {
+  "id": "gear-burglar-s-pack",
+  "name": "Burglar’s pack",
+  "type": "gear"
+ },
+ {
+  "id": "gear-mess-kit",
+  "name": "Mess kit",
+  "type": "gear"
+ },
+ {
+  "id": "gear-chalk",
+  "name": "Chalk",
+  "type": "gear"
+ },
+ {
+  "id": "gear-mirror-steel",
+  "name": "Mirror, steel",
+  "type": "gear"
+ },
+ {
+  "id": "gear-manacles",
+  "name": "Manacles",
+  "type": "gear"
+ },
+ {
+  "id": "gear-caltrops-bag-of-20",
+  "name": "Caltrops (bag of 20)",
+  "type": "gear"
+ },
+ {
+  "id": "gear-ball-bearings-bag-of-1-000",
+  "name": "Ball bearings (bag of 1,000)",
+  "type": "gear"
+ },
+ {
+  "id": "gear-arrows-20",
+  "name": "Arrows (20)",
+  "type": "gear"
+ },
+ {
+  "id": "gear-crossbow-bolts-20",
+  "name": "Crossbow bolts (20)",
+  "type": "gear"
+ },
+ {
+  "id": "gear-sling-bullets-20",
+  "name": "Sling bullets (20)",
+  "type": "gear"
+ },
+ {
+  "id": "gear-hunting-trap",
+  "name": "Hunting trap",
+  "type": "gear"
+ },
+ {
+  "id": "gear-climber-s-kit",
+  "name": "Climber’s kit",
+  "type": "gear"
+ },
+ {
+  "id": "gear-disguise-kit",
+  "name": "Disguise kit",
+  "type": "gear"
+ },
+ {
+  "id": "gear-poisoner-s-kit",
+  "name": "Poisoner’s kit",
+  "type": "gear"
+ },
+ {
+  "id": "gear-book",
+  "name": "Book",
+  "type": "gear"
+ },
+ {
+  "id": "gear-ink-and-quill",
+  "name": "Ink and quill",
+  "type": "gear"
+ },
+ {
+  "id": "gear-map-case",
+  "name": "Map case",
+  "type": "gear"
+ },
+ {
+  "id": "potion-healing",
+  "name": "Potion of Healing",
+  "type": "potion",
+  "rarity": "common",
+  "consumable": true,
+  "text": "Drink to regain 2d4 + 2 HP.",
+  "use": {
+   "heal": "2d4+2"
+  }
+ },
+ {
+  "id": "potion-greater-healing",
+  "name": "Potion of Greater Healing",
+  "type": "potion",
+  "rarity": "uncommon",
+  "consumable": true,
+  "text": "Drink to regain 4d4 + 4 HP.",
+  "use": {
+   "heal": "4d4+4"
+  }
+ },
+ {
+  "id": "potion-superior-healing",
+  "name": "Potion of Superior Healing",
+  "type": "potion",
+  "rarity": "rare",
+  "consumable": true,
+  "text": "Drink to regain 8d4 + 8 HP.",
+  "use": {
+   "heal": "8d4+8"
+  }
+ },
+ {
+  "id": "potion-supreme-healing",
+  "name": "Potion of Supreme Healing",
+  "type": "potion",
+  "rarity": "very rare",
+  "consumable": true,
+  "text": "Drink to regain 10d4 + 20 HP.",
+  "use": {
+   "heal": "10d4+20"
+  }
+ },
+ {
+  "id": "potion-climbing",
+  "name": "Potion of Climbing",
+  "type": "potion",
+  "rarity": "common",
+  "consumable": true,
+  "text": "For 1 hour: climbing speed equal to walking speed, advantage on Athletics checks to climb."
+ },
+ {
+  "id": "potion-fire-breath",
+  "name": "Potion of Fire Breath",
+  "type": "potion",
+  "rarity": "uncommon",
+  "consumable": true,
+  "text": "For 1 hour, as a bonus action exhale fire at a target within 30 ft: 4d6 fire, Dex save DC 13 for half. 3 breaths.",
+  "use": {
+   "roll": "4d6",
+   "label": "fire breath (Dex save DC 13 for half)"
+  }
+ },
+ {
+  "id": "potion-giant-strength",
+  "name": "Potion of Hill Giant Strength",
+  "type": "potion",
+  "rarity": "uncommon",
+  "consumable": true,
+  "text": "Your Strength becomes 21 for 1 hour."
+ },
+ {
+  "id": "potion-heroism",
+  "name": "Potion of Heroism",
+  "type": "potion",
+  "rarity": "rare",
+  "consumable": true,
+  "text": "For 1 hour: 10 temporary HP and the bless spell (+1d4 to attacks and saves)."
+ },
+ {
+  "id": "potion-invisibility",
+  "name": "Potion of Invisibility",
+  "type": "potion",
+  "rarity": "very rare",
+  "consumable": true,
+  "text": "You become invisible for 1 hour, until you attack or cast a spell."
+ },
+ {
+  "id": "potion-speed",
+  "name": "Potion of Speed",
+  "type": "potion",
+  "rarity": "very rare",
+  "consumable": true,
+  "text": "Haste for 1 minute: double speed, +2 AC, advantage on Dex saves, an extra action."
+ },
+ {
+  "id": "potion-resistance",
+  "name": "Potion of Resistance",
+  "type": "potion",
+  "rarity": "uncommon",
+  "consumable": true,
+  "text": "Resistance to one damage type (DM picks) for 1 hour."
+ },
+ {
+  "id": "potion-water-breathing",
+  "name": "Potion of Water Breathing",
+  "type": "potion",
+  "rarity": "uncommon",
+  "consumable": true,
+  "text": "Breathe underwater for 1 hour."
+ },
+ {
+  "id": "antitoxin",
+  "name": "Antitoxin",
+  "type": "potion",
+  "rarity": "common",
+  "consumable": true,
+  "text": "Advantage on saves against poison for 1 hour."
+ },
+ {
+  "id": "elixir-health",
+  "name": "Elixir of Health",
+  "type": "potion",
+  "rarity": "rare",
+  "consumable": true,
+  "text": "Cures any disease and the blinded, deafened, paralyzed and poisoned conditions."
+ },
+ {
+  "id": "oil-slipperiness",
+  "name": "Oil of Slipperiness",
+  "type": "potion",
+  "rarity": "uncommon",
+  "consumable": true,
+  "text": "Freedom of movement for 8 hours, or pour it out to make a 10 ft square slippery."
+ },
+ {
+  "id": "alchemists-fire",
+  "name": "Alchemist’s Fire",
+  "type": "potion",
+  "rarity": "common",
+  "consumable": true,
+  "text": "Throw up to 20 ft; on a hit the target takes 1d4 fire at the start of each of its turns.",
+  "use": {
+   "roll": "1d4",
+   "label": "fire damage (each turn until put out)"
+  }
+ },
+ {
+  "id": "holy-water",
+  "name": "Holy Water",
+  "type": "potion",
+  "rarity": "common",
+  "consumable": true,
+  "text": "Throw up to 20 ft; 2d6 radiant to a fiend or undead.",
+  "use": {
+   "roll": "2d6",
+   "label": "radiant damage (fiends and undead)"
+  }
+ },
+ {
+  "id": "longsword-plus1",
+  "name": "+1 Longsword",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "slashing",
+  "props": [
+   "versatile"
+  ],
+  "note": "versatile 1d10",
+  "base": "longsword",
+  "rarity": "uncommon",
+  "bonus": 1
+ },
+ {
+  "id": "shortsword-plus1",
+  "name": "+1 Shortsword",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d6",
+  "dmgType": "piercing",
+  "props": [
+   "finesse",
+   "light"
+  ],
+  "base": "shortsword",
+  "rarity": "uncommon",
+  "bonus": 1
+ },
+ {
+  "id": "dagger-plus1",
+  "name": "+1 Dagger",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d4",
+  "dmgType": "piercing",
+  "props": [
+   "finesse",
+   "light",
+   "thrown"
+  ],
+  "note": "thrown 20/60 ft",
+  "base": "dagger",
+  "rarity": "uncommon",
+  "bonus": 1
+ },
+ {
+  "id": "greatsword-plus1",
+  "name": "+1 Greatsword",
+  "type": "weapon",
+  "category": "martial",
+  "die": "2d6",
+  "dmgType": "slashing",
+  "props": [
+   "two",
+   "heavy"
+  ],
+  "base": "greatsword",
+  "rarity": "uncommon",
+  "bonus": 1
+ },
+ {
+  "id": "greataxe-plus1",
+  "name": "+1 Greataxe",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d12",
+  "dmgType": "slashing",
+  "props": [
+   "two",
+   "heavy"
+  ],
+  "base": "greataxe",
+  "rarity": "uncommon",
+  "bonus": 1
+ },
+ {
+  "id": "rapier-plus1",
+  "name": "+1 Rapier",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": [
+   "finesse"
+  ],
+  "base": "rapier",
+  "rarity": "uncommon",
+  "bonus": 1
+ },
+ {
+  "id": "mace-plus1",
+  "name": "+1 Mace",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d6",
+  "dmgType": "bludgeoning",
+  "props": [],
+  "base": "mace",
+  "rarity": "uncommon",
+  "bonus": 1
+ },
+ {
+  "id": "warhammer-plus1",
+  "name": "+1 Warhammer",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "bludgeoning",
+  "props": [
+   "versatile"
+  ],
+  "note": "versatile 1d10",
+  "base": "warhammer",
+  "rarity": "uncommon",
+  "bonus": 1
+ },
+ {
+  "id": "longbow-plus1",
+  "name": "+1 Longbow",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": [
+   "ranged",
+   "two",
+   "heavy"
+  ],
+  "note": "range 150/600 ft",
+  "base": "longbow",
+  "rarity": "uncommon",
+  "bonus": 1
+ },
+ {
+  "id": "shortbow-plus1",
+  "name": "+1 Shortbow",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d6",
+  "dmgType": "piercing",
+  "props": [
+   "ranged",
+   "two"
+  ],
+  "note": "range 80/320 ft",
+  "base": "shortbow",
+  "rarity": "uncommon",
+  "bonus": 1
+ },
+ {
+  "id": "longsword-plus2",
+  "name": "+2 Longsword",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "slashing",
+  "props": [
+   "versatile"
+  ],
+  "note": "versatile 1d10",
+  "base": "longsword",
+  "rarity": "rare",
+  "bonus": 2
+ },
+ {
+  "id": "greatsword-plus2",
+  "name": "+2 Greatsword",
+  "type": "weapon",
+  "category": "martial",
+  "die": "2d6",
+  "dmgType": "slashing",
+  "props": [
+   "two",
+   "heavy"
+  ],
+  "base": "greatsword",
+  "rarity": "rare",
+  "bonus": 2
+ },
+ {
+  "id": "longbow-plus2",
+  "name": "+2 Longbow",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": [
+   "ranged",
+   "two",
+   "heavy"
+  ],
+  "note": "range 150/600 ft",
+  "base": "longbow",
+  "rarity": "rare",
+  "bonus": 2
+ },
+ {
+  "id": "rapier-plus2",
+  "name": "+2 Rapier",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": [
+   "finesse"
+  ],
+  "base": "rapier",
+  "rarity": "rare",
+  "bonus": 2
+ },
+ {
+  "id": "longsword-plus3",
+  "name": "+3 Longsword",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "slashing",
+  "props": [
+   "versatile"
+  ],
+  "note": "versatile 1d10",
+  "base": "longsword",
+  "rarity": "very rare",
+  "bonus": 3
+ },
+ {
+  "id": "flame-tongue",
+  "name": "Flame Tongue (Longsword)",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "slashing",
+  "props": [
+   "versatile"
+  ],
+  "note": "versatile 1d10",
+  "base": "longsword",
+  "rarity": "rare",
+  "text": "While aflame it sheds bright light 40 ft and deals +2d6 fire damage.",
+  "extraDice": "2d6",
+  "extraType": "fire"
+ },
+ {
+  "id": "frost-brand",
+  "name": "Frost Brand (Longsword)",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "slashing",
+  "props": [
+   "versatile"
+  ],
+  "note": "versatile 1d10",
+  "base": "longsword",
+  "rarity": "very rare",
+  "text": "+1d6 cold damage. Resistance to fire. Puts out nearby flames.",
+  "extraDice": "1d6",
+  "extraType": "cold"
+ },
+ {
+  "id": "sun-blade",
+  "name": "Sun Blade",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "radiant",
+  "props": [
+   "finesse",
+   "versatile"
+  ],
+  "note": "versatile 1d10",
+  "base": "longsword",
+  "rarity": "rare",
+  "bonus": 2,
+  "text": "A blade of pure radiance: deals radiant damage, +1d8 more against undead. Sheds bright light 15 ft."
+ },
+ {
+  "id": "dragon-slayer",
+  "name": "Dragon Slayer (Greatsword)",
+  "type": "weapon",
+  "category": "martial",
+  "die": "2d6",
+  "dmgType": "slashing",
+  "props": [
+   "two",
+   "heavy"
+  ],
+  "base": "greatsword",
+  "rarity": "rare",
+  "bonus": 1,
+  "text": "Against dragons: +3d6 extra damage."
+ },
+ {
+  "id": "giant-slayer",
+  "name": "Giant Slayer (Greataxe)",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d12",
+  "dmgType": "slashing",
+  "props": [
+   "two",
+   "heavy"
+  ],
+  "base": "greataxe",
+  "rarity": "rare",
+  "bonus": 1,
+  "text": "Against giants: +2d6 extra damage and the giant must make a DC 15 Str save or fall prone."
+ },
+ {
+  "id": "mace-of-disruption",
+  "name": "Mace of Disruption",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d6",
+  "dmgType": "bludgeoning",
+  "props": [],
+  "base": "mace",
+  "rarity": "rare",
+  "text": "Against fiends and undead: +2d6 radiant; a creature with 25 HP or less must make a DC 15 Wis save or be destroyed."
+ },
+ {
+  "id": "javelin-of-lightning",
+  "name": "Javelin of Lightning",
+  "type": "weapon",
+  "category": "simple",
+  "die": "1d6",
+  "dmgType": "piercing",
+  "props": [
+   "thrown"
+  ],
+  "note": "thrown 30/120 ft",
+  "base": "javelin",
+  "rarity": "uncommon",
+  "text": "Once per dawn, throw it as a bolt of lightning: 4d6 lightning in a 120 ft line (Dex DC 13 half) plus the javelin’s damage.",
+  "use": {
+   "roll": "4d6",
+   "label": "lightning bolt"
+  },
+  "charges": 1
+ },
+ {
+  "id": "oathbow",
+  "name": "Oathbow",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": [
+   "ranged",
+   "two",
+   "heavy"
+  ],
+  "note": "range 150/600 ft",
+  "base": "longbow",
+  "rarity": "very rare",
+  "text": "Speak your sworn enemy’s name: advantage against it and +3d6 piercing damage."
+ },
+ {
+  "id": "vicious-rapier",
+  "name": "Vicious Rapier",
+  "type": "weapon",
+  "category": "martial",
+  "die": "1d8",
+  "dmgType": "piercing",
+  "props": [
+   "finesse"
+  ],
+  "base": "rapier",
+  "rarity": "rare",
+  "text": "On a natural 20, +7 extra damage."
+ },
+ {
+  "id": "chain-mail-plus1",
+  "name": "+1 Chain Mail",
+  "type": "armor",
+  "armor": "heavy",
+  "baseAC": 16,
+  "base": "chain-mail",
+  "rarity": "rare",
+  "bonus": 1
+ },
+ {
+  "id": "plate-plus1",
+  "name": "+1 Plate Armor",
+  "type": "armor",
+  "armor": "heavy",
+  "baseAC": 18,
+  "base": "plate",
+  "rarity": "rare",
+  "bonus": 1
+ },
+ {
+  "id": "studded-leather-plus1",
+  "name": "+1 Studded Leather",
+  "type": "armor",
+  "armor": "light",
+  "baseAC": 12,
+  "base": "studded-leather",
+  "rarity": "rare",
+  "bonus": 1
+ },
+ {
+  "id": "breastplate-plus1",
+  "name": "+1 Breastplate",
+  "type": "armor",
+  "armor": "medium",
+  "baseAC": 14,
+  "base": "breastplate",
+  "rarity": "rare",
+  "bonus": 1
+ },
+ {
+  "id": "elven-chain",
+  "name": "Elven Chain",
+  "type": "armor",
+  "armor": "light",
+  "baseAC": 13,
+  "base": "chain-shirt",
+  "rarity": "rare",
+  "bonus": 1,
+  "text": "Counts as light armor and anyone can wear it."
+ },
+ {
+  "id": "mithral-half-plate",
+  "name": "Mithral Half Plate",
+  "type": "armor",
+  "armor": "medium",
+  "baseAC": 15,
+  "base": "half-plate",
+  "rarity": "uncommon",
+  "text": "No Stealth disadvantage and no Strength needed."
+ },
+ {
+  "id": "adamantine-plate",
+  "name": "Adamantine Plate",
+  "type": "armor",
+  "armor": "heavy",
+  "baseAC": 18,
+  "base": "plate",
+  "rarity": "uncommon",
+  "text": "Critical hits against you count as normal hits."
+ },
+ {
+  "id": "dwarven-plate",
+  "name": "Dwarven Plate",
+  "type": "armor",
+  "armor": "heavy",
+  "baseAC": 18,
+  "base": "plate",
+  "rarity": "very rare",
+  "bonus": 2,
+  "text": "You can reduce being pushed or knocked back by up to 10 ft."
+ },
+ {
+  "id": "shield-plus1",
+  "name": "+1 Shield",
+  "type": "shield",
+  "ac": 2,
+  "bonus": 1,
+  "rarity": "uncommon"
+ },
+ {
+  "id": "shield-plus2",
+  "name": "+2 Shield",
+  "type": "shield",
+  "ac": 2,
+  "bonus": 2,
+  "rarity": "rare"
+ },
+ {
+  "id": "sentinel-shield",
+  "name": "Sentinel Shield",
+  "type": "shield",
+  "ac": 2,
+  "rarity": "uncommon",
+  "text": "Advantage on initiative and Perception checks."
+ },
+ {
+  "id": "ring-protection",
+  "name": "Ring of Protection",
+  "type": "magic",
+  "rarity": "rare",
+  "text": "+1 AC and +1 to saving throws.",
+  "ac": 1,
+  "effects": [
+   {
+    "scope": [
+     "save"
+    ],
+    "mod": 1
+   }
+  ]
+ },
+ {
+  "id": "cloak-protection",
+  "name": "Cloak of Protection",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "+1 AC and +1 to saving throws.",
+  "ac": 1,
+  "effects": [
+   {
+    "scope": [
+     "save"
+    ],
+    "mod": 1
+   }
+  ]
+ },
+ {
+  "id": "luckstone",
+  "name": "Stone of Good Luck",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "+1 to ability checks and saving throws.",
+  "effects": [
+   {
+    "scope": [
+     "check",
+     "save"
+    ],
+    "mod": 1
+   }
+  ]
+ },
+ {
+  "id": "bracers-defense",
+  "name": "Bracers of Defense",
+  "type": "magic",
+  "rarity": "rare",
+  "text": "+2 AC while you wear no armor and use no shield.",
+  "ac": 2,
+  "noArmor": true
+ },
+ {
+  "id": "amulet-health",
+  "name": "Amulet of Health",
+  "type": "magic",
+  "rarity": "rare",
+  "text": "Your Constitution becomes 19 while you wear it."
+ },
+ {
+  "id": "gauntlets-ogre-power",
+  "name": "Gauntlets of Ogre Power",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Your Strength becomes 19 while you wear them."
+ },
+ {
+  "id": "headband-intellect",
+  "name": "Headband of Intellect",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Your Intelligence becomes 19 while you wear it."
+ },
+ {
+  "id": "boots-elvenkind",
+  "name": "Boots of Elvenkind",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Your steps make no sound: advantage on Stealth checks to move silently."
+ },
+ {
+  "id": "cloak-elvenkind",
+  "name": "Cloak of Elvenkind",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Hood up: Perception checks to see you have disadvantage, and you have advantage on Stealth to hide."
+ },
+ {
+  "id": "boots-speed",
+  "name": "Boots of Speed",
+  "type": "magic",
+  "rarity": "rare",
+  "text": "Click the heels: double walking speed for up to 10 minutes per day."
+ },
+ {
+  "id": "winged-boots",
+  "name": "Winged Boots",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Flying speed equal to walking speed, up to 4 hours per day."
+ },
+ {
+  "id": "goggles-night",
+  "name": "Goggles of Night",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Darkvision out to 60 ft."
+ },
+ {
+  "id": "eyes-eagle",
+  "name": "Eyes of the Eagle",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Advantage on Perception checks that rely on sight."
+ },
+ {
+  "id": "gloves-missile-snaring",
+  "name": "Gloves of Missile Snaring",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Reaction: reduce ranged weapon damage by 1d10 + Dex modifier; catch it if reduced to 0."
+ },
+ {
+  "id": "brooch-shielding",
+  "name": "Brooch of Shielding",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Resistance to force damage; immune to Magic Missile."
+ },
+ {
+  "id": "periapt-wound-closure",
+  "name": "Periapt of Wound Closure",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "You stabilize automatically at 0 HP, and healing from hit dice is doubled."
+ },
+ {
+  "id": "ring-feather-falling",
+  "name": "Ring of Feather Falling",
+  "type": "magic",
+  "rarity": "rare",
+  "text": "You fall at 60 ft per round and take no falling damage."
+ },
+ {
+  "id": "ring-free-action",
+  "name": "Ring of Free Action",
+  "type": "magic",
+  "rarity": "rare",
+  "text": "Difficult terrain doesn’t slow you and you can’t be paralyzed or restrained by magic."
+ },
+ {
+  "id": "ring-resistance",
+  "name": "Ring of Resistance",
+  "type": "magic",
+  "rarity": "rare",
+  "text": "Resistance to one damage type (set by the ring’s gem)."
+ },
+ {
+  "id": "bag-holding",
+  "name": "Bag of Holding",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Holds up to 500 lb in an extradimensional space; always weighs 15 lb."
+ },
+ {
+  "id": "rope-climbing",
+  "name": "Rope of Climbing",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "60 ft of rope that moves, knots and ties itself on command."
+ },
+ {
+  "id": "immovable-rod",
+  "name": "Immovable Rod",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Press the button and it stays fixed in place, holding up to 8,000 lb."
+ },
+ {
+  "id": "wand-magic-missiles",
+  "name": "Wand of Magic Missiles",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "7 charges, regains 1d6 + 1 at dawn. Spend 1 to cast Magic Missile (3 darts, always hit).",
+  "use": {
+   "roll": "3d4+3",
+   "label": "magic missile (3 darts)"
+  },
+  "charges": 7
+ },
+ {
+  "id": "wand-web",
+  "name": "Wand of Web",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "7 charges. Spend 1 to cast Web (Dex save DC 15).",
+  "charges": 7
+ },
+ {
+  "id": "necklace-fireballs",
+  "name": "Necklace of Fireballs",
+  "type": "magic",
+  "rarity": "rare",
+  "text": "Throw a bead: 8d6 fire in a 20 ft radius, Dex save DC 15 for half.",
+  "use": {
+   "roll": "8d6",
+   "label": "fireball (Dex DC 15 half)"
+  },
+  "charges": 5
+ },
+ {
+  "id": "staff-healing",
+  "name": "Staff of Healing",
+  "type": "magic",
+  "rarity": "rare",
+  "text": "10 charges. Cast Cure Wounds (1 charge per spell level), Lesser Restoration or Mass Cure Wounds.",
+  "use": {
+   "roll": "1d8+4",
+   "label": "cure wounds"
+  },
+  "charges": 10
+ },
+ {
+  "id": "pearl-power",
+  "name": "Pearl of Power",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Once per day, regain one spell slot of up to 3rd level."
+ },
+ {
+  "id": "robe-useful-items",
+  "name": "Robe of Useful Items",
+  "type": "magic",
+  "rarity": "uncommon",
+  "text": "Covered in cloth patches you can pull off to make real items."
+ }
+]

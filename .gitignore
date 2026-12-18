@@ -1,0 +1,12 @@
+# Downloaded asset packs (the app uses resized copies in scenes/ and icons/items/)
+*.zip
+
+# Local tool settings and scratch folders
+.claude/
+_*-preview/
+__pycache__/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

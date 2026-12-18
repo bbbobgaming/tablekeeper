@@ -1,0 +1,1092 @@
+{
+  "monsters": {
+    "goblin": {
+      "name": "Goblin",
+      "ac": 15,
+      "hp": 7,
+      "init": 2,
+      "speed": "30 ft",
+      "attacks": [
+        {
+          "name": "Scimitar",
+          "hit": 4,
+          "dmg": "1d6+2",
+          "type": "slashing"
+        },
+        {
+          "name": "Shortbow",
+          "hit": 4,
+          "dmg": "1d6+2",
+          "type": "piercing",
+          "note": "range 80/320 ft"
+        }
+      ],
+      "traits": [
+        "Nimble Escape: can Disengage or Hide as a bonus action each turn."
+      ],
+      "tactic": "Cowardly. Shoots from cover, hides, and runs when the fight turns bad."
+    },
+    "goblin-boss": {
+      "name": "Goblin Boss",
+      "ac": 17,
+      "hp": 21,
+      "init": 2,
+      "speed": "30 ft",
+      "attacks": [
+        {
+          "name": "Scimitar (twice per turn)",
+          "hit": 4,
+          "dmg": "1d6+2",
+          "type": "slashing"
+        },
+        {
+          "name": "Javelin",
+          "hit": 2,
+          "dmg": "1d6",
+          "type": "piercing",
+          "note": "range 30/120 ft"
+        }
+      ],
+      "traits": [
+        "Nimble Escape: can Disengage or Hide as a bonus action.",
+        "Redirect Attack (reaction): when hit, swaps places with a goblin next to it and the goblin takes the hit."
+      ],
+      "tactic": "Shouts orders, pushes goblins in front, and surrenders at 5 HP or less."
+    },
+    "wolf": {
+      "name": "Wolf",
+      "ac": 13,
+      "hp": 11,
+      "init": 2,
+      "speed": "40 ft",
+      "attacks": [
+        {
+          "name": "Bite",
+          "hit": 4,
+          "dmg": "2d4+2",
+          "type": "piercing",
+          "note": "a Medium or smaller target must pass a DC 11 Strength save or be knocked prone"
+        }
+      ],
+      "traits": [
+        "Pack Tactics: advantage on attacks if another wolf is next to the target.",
+        "Keen hearing and smell."
+      ],
+      "tactic": "Hungry, not evil. Circles the weakest-looking hero. Flees when hurt below half HP."
+    },
+    "kobold": {
+      "name": "Kobold",
+      "ac": 12,
+      "hp": 5,
+      "init": 2,
+      "speed": "30 ft",
+      "attacks": [
+        {
+          "name": "Dagger",
+          "hit": 4,
+          "dmg": "1d4+2",
+          "type": "piercing"
+        },
+        {
+          "name": "Sling",
+          "hit": 4,
+          "dmg": "1d4+2",
+          "type": "bludgeoning",
+          "note": "range 30/120 ft"
+        }
+      ],
+      "traits": [
+        "Pack Tactics: advantage on attacks if another kobold is next to the target.",
+        "Sunlight Sensitivity: disadvantage on attacks and sight checks in bright sunlight."
+      ],
+      "tactic": "Squeaky and dramatic. Fights in groups, scatters if the chief falls."
+    },
+    "kobold-chief": {
+      "name": "Chief Yip",
+      "ac": 14,
+      "hp": 16,
+      "init": 2,
+      "speed": "30 ft",
+      "attacks": [
+        {
+          "name": "Moon-Spoon (a huge ladle)",
+          "hit": 4,
+          "dmg": "1d8+2",
+          "type": "bludgeoning"
+        },
+        {
+          "name": "Throw cheese rind",
+          "hit": 4,
+          "dmg": "1d4",
+          "type": "bludgeoning",
+          "note": "range 20/60 ft; on a hit the target is distracted: disadvantage on its next attack"
+        }
+      ],
+      "traits": [
+        "Pack Tactics.",
+        "Sunlight Sensitivity.",
+        "Made for this adventure (not an SRD monster)."
+      ],
+      "tactic": "Brave until hit once, then wants to talk. Truly believes the cheese is a piece of the moon."
+    },
+    "giant-rat": {
+      "name": "Giant Rat",
+      "ac": 12,
+      "hp": 7,
+      "init": 2,
+      "speed": "30 ft",
+      "attacks": [
+        {
+          "name": "Bite",
+          "hit": 4,
+          "dmg": "1d4+2",
+          "type": "piercing"
+        }
+      ],
+      "traits": [
+        "Pack Tactics: advantage on attacks if another rat is next to the target.",
+        "Keen smell. Darkvision."
+      ],
+      "tactic": "Wearing little ribbons: these are the kobolds' pets. Can be lured off with food."
+    },
+    "giant-crab": {
+      "name": "Giant Crab",
+      "ac": 15,
+      "hp": 13,
+      "init": 1,
+      "speed": "30 ft, swim 30 ft",
+      "attacks": [
+        {
+          "name": "Claw",
+          "hit": 3,
+          "dmg": "1d6+1",
+          "type": "bludgeoning",
+          "note": "target is grappled (escape DC 11); a crab has two claws and can hold two targets"
+        }
+      ],
+      "traits": [
+        "Amphibious. Blindsight 30 ft."
+      ],
+      "tactic": "Grabs anyone near the water and tries to drag them under the waves."
+    },
+    "skeleton": {
+      "name": "Skeleton",
+      "ac": 13,
+      "hp": 13,
+      "init": 2,
+      "speed": "30 ft",
+      "attacks": [
+        {
+          "name": "Shortsword",
+          "hit": 4,
+          "dmg": "1d6+2",
+          "type": "piercing"
+        },
+        {
+          "name": "Shortbow",
+          "hit": 4,
+          "dmg": "1d6+2",
+          "type": "piercing",
+          "note": "range 80/320 ft"
+        }
+      ],
+      "traits": [
+        "Takes double damage from bludgeoning (clubs, maces, hammers).",
+        "Immune to poison. Can't be frightened."
+      ],
+      "tactic": "Mindless. Attacks whoever is closest, never retreats."
+    },
+    "zombie": {
+      "name": "Drowned Zombie",
+      "ac": 8,
+      "hp": 22,
+      "init": -2,
+      "speed": "20 ft",
+      "attacks": [
+        {
+          "name": "Slam",
+          "hit": 3,
+          "dmg": "1d6+1",
+          "type": "bludgeoning"
+        }
+      ],
+      "traits": [
+        "Undead Fortitude: when dropped to 0 HP, it makes a Constitution save (DC 5 + the damage taken). On a success it stays up with 1 HP. Radiant damage and critical hits skip this.",
+        "Immune to poison."
+      ],
+      "tactic": "Slow and relentless. Rises out of the water when someone wades close."
+    },
+    "animated-armor": {
+      "name": "Chapel Guardian (animated armor)",
+      "ac": 18,
+      "hp": 33,
+      "init": 0,
+      "speed": "25 ft",
+      "attacks": [
+        {
+          "name": "Slam (twice per turn)",
+          "hit": 4,
+          "dmg": "1d6+2",
+          "type": "bludgeoning"
+        }
+      ],
+      "traits": [
+        "Immune to poison and psychic damage. Can't be charmed, frightened or paralyzed.",
+        "Looks like an empty suit of armor until it moves."
+      ],
+      "tactic": "Blocks the stair. Stops at once and kneels if someone says the name 'Ilsabet'."
+    }
+  },
+  "adventures": [
+    {
+      "id": "lantern",
+      "title": "The Lantern-Keeper's Lost Light",
+      "level": "1",
+      "players": "3–5",
+      "length": "about 1½ hours",
+      "tone": "Classic first quest",
+      "pitch": "Goblins stole the magic lantern from the village lighthouse. Without it, tonight's fishing boats will hit the rocks.",
+      "story": "Old Maren keeps the Saltmeadow lighthouse burning with the Everflame, a lantern that never goes out. Last night goblins crept in and took it. Their leader, Snig, wears it as a glowing crown, because his tribe is afraid of the dark thing in the pool at the back of their cave. The heroes follow the tracks through the woods, sneak or fight past the cave guards, open an old dwarf door and face Snig. They can win the lantern by fighting, or by giving the goblins another way to keep the dark away.",
+      "tips": [
+        "Read the boxed text out loud, then ask: “What do you do?”",
+        "When a player tries something and you're not sure, ask for a check. DC 10 is easy, 13 is medium, 15 is hard.",
+        "Nobody has to fight every time. Talking, sneaking and clever ideas are all good ways to win.",
+        "If players get stuck, let a goblin, a wolf or Maren give them a hint."
+      ],
+      "scenes": [
+        {
+          "id": "saltmeadow",
+          "title": "Saltmeadow at Dusk",
+          "backdrop": "coast",
+          "read": "The sun is sinking into the sea as you reach the little fishing village of Saltmeadow. Out on the cliff, the tall white lighthouse stands dark. That is wrong: everyone knows its light has never once gone out.\n\nAn old woman with a lantern-shaped pendant hurries down the path toward you, leaning on a crooked walking stick. “Thank the tides, travelers!” she gasps. “Someone stole the Everflame from my lighthouse last night. The boats come home after midnight, and without the light they'll smash on the rocks. Please, will you help?”",
+          "notes": [
+            "Maren is kind, worried and a little bossy. She offers 50 gold pieces for the group and a hot fish supper.",
+            "The Everflame is a brass lantern that burns forever without oil. It's been in her family for 200 years.",
+            "The heroes have until midnight. If you want tension, say the church bell rings each hour."
+          ],
+          "checks": [
+            {
+              "skill": "Investigation",
+              "dc": 10,
+              "what": "Search the lighthouse: small muddy footprints, a broken window, and a trail into the Thornwood."
+            },
+            {
+              "skill": "Perception",
+              "dc": 12,
+              "what": "Spot a scrap of green cloth on a nail. Goblins wear rags like this."
+            },
+            {
+              "skill": "Insight",
+              "dc": 10,
+              "what": "Maren is telling the truth. She is scared for her grandson, who is on one of the boats."
+            },
+            {
+              "skill": "Persuasion",
+              "dc": 15,
+              "what": "Ask for more money: she adds a Potion of Healing from her shelf."
+            }
+          ],
+          "ifs": [
+            {
+              "if": "Players ask around the village",
+              "then": "A fisherman saw “little green folk” running into the Thornwood, and heard howling there."
+            },
+            {
+              "if": "Players want to buy things",
+              "then": "The village shop has torches, rope and rations at normal prices."
+            }
+          ],
+          "next": [
+            {
+              "to": "thornwood",
+              "label": "Follow the trail into the Thornwood"
+            }
+          ],
+          "time": "night"
+        },
+        {
+          "id": "thornwood",
+          "title": "The Thornwood Trail",
+          "backdrop": "forest",
+          "read": "The trail leads off the road into the Thornwood, where twisted trees lean over the path and their branches scratch at your cloaks. The last daylight fades. Somewhere ahead, a long howl rises, and another answers it.\n\nFrom the bushes, two pairs of yellow eyes watch you. Two thin grey wolves step onto the path, ribs showing, lips pulled back from their teeth.",
+          "notes": [
+            "These wolves are starving, not evil. The goblins have been stealing their prey.",
+            "This is a good first fight to teach the rules: initiative, attacking, and hit points."
+          ],
+          "checks": [
+            {
+              "skill": "Survival",
+              "dc": 12,
+              "what": "Follow the goblin tracks without getting lost. On a fail the group loses an hour, and the cave guards are more alert (+2 to their Perception)."
+            },
+            {
+              "skill": "Animal Handling",
+              "dc": 13,
+              "what": "Calm the wolves. Tossing them food (like rations) gives advantage. Success means no fight."
+            },
+            {
+              "skill": "Intimidation",
+              "dc": 12,
+              "what": "Shout, wave a torch or look big: the wolves back off into the trees."
+            }
+          ],
+          "encounter": {
+            "foes": [
+              {
+                "m": "wolf",
+                "n": 2
+              }
+            ],
+            "note": "For 3 players use 1 wolf. For 5 players add a third. Wolves run when below half HP."
+          },
+          "ifs": [
+            {
+              "if": "The heroes feed the wolves",
+              "then": "Later, in the cave, a wolf appears and growls at the goblins: the heroes get advantage on one attack."
+            }
+          ],
+          "next": [
+            {
+              "to": "cavemouth",
+              "label": "Reach the goblin cave"
+            }
+          ],
+          "time": "night"
+        },
+        {
+          "id": "cavemouth",
+          "title": "The Cave Mouth",
+          "backdrop": "cave",
+          "read": "The trail ends at a hill of mossy rocks. A dark cave mouth yawns open at its base, half hidden behind a curtain of hanging roots. Old bones and broken pots lie scattered on the ground outside.\n\nNear the entrance is a heap of branches that looks a little too neat. From behind it comes a soft, wet sound… someone is chewing.",
+          "notes": [
+            "Two goblin lookouts, Nob and Grib, are hiding behind the branch pile eating a stolen chicken.",
+            "They are bored, hungry, and more afraid of their boss than of anyone else."
+          ],
+          "checks": [
+            {
+              "skill": "Perception",
+              "dc": 13,
+              "what": "Notice the two goblins behind the branches before they notice you."
+            },
+            {
+              "skill": "Stealth (whole group)",
+              "dc": 12,
+              "what": "Sneak past. If at least half the group succeeds, everyone gets by."
+            },
+            {
+              "skill": "Deception",
+              "dc": 13,
+              "what": "Pretend to be visitors for the boss: the goblins let you in and point the way."
+            },
+            {
+              "skill": "Persuasion",
+              "dc": 12,
+              "what": "Offer food or coins: they tell you about the puzzle door and the scary pool."
+            }
+          ],
+          "encounter": {
+            "foes": [
+              {
+                "m": "goblin",
+                "n": 2
+              }
+            ],
+            "note": "If a fight starts and one goblin falls, the other tries to run inside to warn Snig."
+          },
+          "ifs": [
+            {
+              "if": "A goblin escapes inside",
+              "then": "Snig is ready in the last scene: he gets an extra goblin and can't be surprised."
+            },
+            {
+              "if": "The heroes capture a goblin",
+              "then": "It tells them the door code is “flame, moon, sun” for its freedom."
+            }
+          ],
+          "next": [
+            {
+              "to": "door",
+              "label": "Go deeper into the cave"
+            }
+          ],
+          "time": "night"
+        },
+        {
+          "id": "door",
+          "title": "The Dwarf Door",
+          "backdrop": "dungeon",
+          "read": "The tunnel ends at a round stone door, much older than the rest of the cave. Dwarven runes run around its edge. In its center are three carved stones you can press: a flame, a crescent moon and a sun.\n\nAbove them is a line of words in Common, worn but readable:\n“First the flame when day is done. Then the moon. And last, the sun.”",
+          "notes": [
+            "The answer: press flame, then moon, then sun. The door rolls open.",
+            "A wrong order fires darts from small holes: everyone in front of the door makes a DC 12 Dexterity save or takes 1d4 piercing damage. The stones then reset.",
+            "Goblins get through a tight crawl-hole to the left, hidden behind a boulder."
+          ],
+          "checks": [
+            {
+              "skill": "Intelligence (any)",
+              "dc": 10,
+              "what": "Get a hint: “It sounds like the order of the night: evening, night, morning.”"
+            },
+            {
+              "skill": "Investigation",
+              "dc": 12,
+              "what": "Spot the tiny dart holes around the door."
+            },
+            {
+              "skill": "Perception",
+              "dc": 14,
+              "what": "Find the goblin crawl-hole. Small characters fit easily; others need a DC 10 Athletics check."
+            }
+          ],
+          "ifs": [
+            {
+              "if": "Players try to break the door",
+              "then": "It's very thick. A DC 20 Strength check, or a crowbar for advantage."
+            }
+          ],
+          "next": [
+            {
+              "to": "throne",
+              "label": "Enter Snig's hall"
+            }
+          ],
+          "time": "day"
+        },
+        {
+          "id": "throne",
+          "title": "Snig's Glittering Hall",
+          "backdrop": "cave",
+          "read": "Beyond the door is a wide cavern full of junk: bent spoons, broken mirrors and a wagon wheel nailed to the wall like a trophy. At the back, a dark pool ripples quietly.\n\nOn a throne made of crates sits a goblin wearing a brass lantern tied to his head with string. It blazes with bright golden light. “Who dares enter the hall of SNIG THE GLITTERING?” he shrieks. Two goblins grab their spears.",
+          "notes": [
+            "Snig stole the lantern because something lives in the dark pool. (It's just a big harmless catfish, but the goblins don't know that.)",
+            "If the heroes promise to keep the dark away another way (like giving him torches, a mirror trick, or scaring off the “monster”), Snig will trade.",
+            "Snig surrenders at 5 HP or less and begs for mercy."
+          ],
+          "checks": [
+            {
+              "skill": "Persuasion",
+              "dc": 14,
+              "what": "Strike a deal with Snig. Offering torches, a lantern or another light gives advantage."
+            },
+            {
+              "skill": "Intimidation",
+              "dc": 15,
+              "what": "Scare Snig into handing over the lantern."
+            },
+            {
+              "skill": "Investigation or Nature",
+              "dc": 12,
+              "what": "Look in the pool: it's only a giant old catfish. Showing the goblins this makes them laugh and calm down."
+            }
+          ],
+          "encounter": {
+            "foes": [
+              {
+                "m": "goblin-boss",
+                "n": 1
+              },
+              {
+                "m": "goblin",
+                "n": 2
+              }
+            ],
+            "note": "For 3 players use 1 goblin. For 5 players add one. If a goblin escaped earlier, add one more."
+          },
+          "loot": {
+            "items": [
+              {
+                "id": "potion-healing",
+                "qty": 2
+              },
+              {
+                "id": "gear-lantern-hooded",
+                "qty": 1
+              }
+            ],
+            "coins": {
+              "gp": 15,
+              "sp": 30
+            },
+            "note": "Snig's treasure box. The Everflame itself must go back to Maren."
+          },
+          "next": [
+            {
+              "to": "homecoming",
+              "label": "Hurry back to the lighthouse"
+            }
+          ],
+          "time": "night"
+        },
+        {
+          "id": "homecoming",
+          "title": "The Light Returns",
+          "backdrop": "coast",
+          "read": "You race up the cliff path as the village clock strikes eleven. Maren takes the Everflame in shaking hands and climbs the lighthouse stairs.\n\nA moment later, golden light sweeps across the sea. Far out on the dark water, tiny lanterns answer it: the fishing boats turn toward home. Down on the beach, the villagers cheer, and Maren hugs every one of you, whether you like it or not.",
+          "notes": [
+            "Maren pays the 50 gold she promised and feeds everyone fish pie.",
+            "Her grandson Toby, back safe, gives the hero he likes most his lucky shell (no magic, but they don't know that).",
+            "Possible next adventure: the catfish in the goblin pool was wearing a gold ring… where did it come from?"
+          ],
+          "loot": {
+            "items": [
+              {
+                "id": "potion-healing",
+                "qty": 1
+              }
+            ],
+            "coins": {
+              "gp": 50
+            },
+            "note": "Maren's reward."
+          },
+          "next": [],
+          "time": "night"
+        }
+      ]
+    },
+    {
+      "id": "cheese",
+      "title": "The Great Cheese Heist",
+      "level": "1–2",
+      "players": "3–5",
+      "length": "about 2 hours",
+      "tone": "Comedy, little fighting",
+      "pitch": "Someone stole the giant prize cheese from the village festival. The judging is at sundown.",
+      "story": "The village of Butterholm holds its Cheese Festival every year, and the prize wheel, “Old Goldie”, is a cheese as tall as a halfling. Last night it vanished. The thieves were kobolds from the old quarry, who saw it glowing in the moonlight and decided it was a piece of the Moon that fell to earth. Now they worship it. The heroes ask around town, follow the clues past silly traps to the kobold camp, and get the cheese back before sundown by fighting, tricking or talking.",
+      "tips": [
+        "This adventure is meant to be silly. Use funny voices and let the players be ridiculous.",
+        "Most problems here can be solved without a fight. Reward clever ideas with advantage.",
+        "If players get stuck in town, have a child run up with a clue."
+      ],
+      "scenes": [
+        {
+          "id": "festival",
+          "title": "The Butterholm Cheese Festival",
+          "backdrop": "village",
+          "read": "Butterholm is covered in yellow flags. Stalls sell cheese pies, cheese soup, cheese candy and something called “cheese tea”. Musicians play, children chase a runaway goat, and everyone smells faintly of cheddar.\n\nBut in the middle of the square, a large wooden stand is empty. A round man in a tall yellow hat stands beside it, wringing his hands. “Disaster! Catastrophe! Old Goldie is GONE!” he wails. “The judging is at sundown, and without our prize cheese the festival is ruined!”",
+          "notes": [
+            "The round man is Mayor Pip Dunwhistle. Dramatic, but nice. He offers 30 gold and a year's supply of cheese.",
+            "Old Goldie weighs as much as two grown dwarves. Whoever stole it needed a cart or lots of helpers.",
+            "There are about 6 hours until sundown."
+          ],
+          "checks": [
+            {
+              "skill": "Investigation",
+              "dc": 11,
+              "what": "Find tiny clawed footprints, lots of them, and wheel tracks from a small cart."
+            },
+            {
+              "skill": "Perception",
+              "dc": 12,
+              "what": "Notice a trail of cheese crumbs leading toward the north road."
+            },
+            {
+              "skill": "Nature",
+              "dc": 13,
+              "what": "The footprints are reptile-like. Probably kobolds: small dragon-folk who live in caves."
+            }
+          ],
+          "ifs": [
+            {
+              "if": "Players want to eat or shop",
+              "then": "Let them! Cheese tea tastes awful. A stall sells a Potion of Healing for 50 gp."
+            }
+          ],
+          "next": [
+            {
+              "to": "suspects",
+              "label": "Question the townsfolk"
+            }
+          ],
+          "time": "day"
+        },
+        {
+          "id": "suspects",
+          "title": "Suspects and Gossip",
+          "backdrop": "tavern",
+          "read": "The Merry Curd tavern is packed with festival guests, and everyone has an opinion about the theft.\n\nAt one table, a thin woman with a cheese-knife necklace is shouting that she had nothing to do with it. In the corner, a bard with a squashed hat is snoring into his soup. And behind the bar, the innkeeper is polishing the same mug over and over, watching everyone.",
+          "notes": [
+            "Hattie Brine is the rival cheesemaker. She's nervous because she ate a slice of Goldie yesterday when nobody was looking. She did NOT steal it. She saw “a parade of little lizard folk with a cart” after midnight.",
+            "Wendel the bard was out late. He saw “tiny lanterns dancing up the quarry road, singing about the moon”.",
+            "Bessa the innkeeper knows the old quarry is two hours north, and that “something squeaky” lives there."
+          ],
+          "checks": [
+            {
+              "skill": "Insight",
+              "dc": 12,
+              "what": "Hattie is hiding something, but she isn't the thief."
+            },
+            {
+              "skill": "Persuasion or Intimidation",
+              "dc": 10,
+              "what": "Hattie confesses about the slice and tells what she saw."
+            },
+            {
+              "skill": "Medicine or a splash of water",
+              "dc": 10,
+              "what": "Wake Wendel up. He tells his story in a terrible song."
+            }
+          ],
+          "ifs": [
+            {
+              "if": "Players accuse Hattie",
+              "then": "She bursts into tears, then tells the truth. The crowd boos the heroes a little."
+            }
+          ],
+          "next": [
+            {
+              "to": "quarry",
+              "label": "Head up the quarry road"
+            }
+          ],
+          "time": "day"
+        },
+        {
+          "id": "quarry",
+          "title": "The Quarry Road",
+          "backdrop": "mountain",
+          "read": "The road climbs into rocky hills. Cheese crumbs still mark the way. Halfway up, someone has painted a sign on a flat stone in very bad Common:\n“TURN BAK. HERE BE DRAGUNS. (REELY.)”\n\nJust past the sign, the path narrows between two boulders, and the ground looks oddly soft. From somewhere nearby comes a chorus of squeaking.",
+          "notes": [
+            "The kobolds set two traps: a covered pit (6 feet deep) and a net hanging over the path.",
+            "Two giant rats with ribbons tied around their necks guard the path. They are the kobolds' pets."
+          ],
+          "checks": [
+            {
+              "skill": "Perception",
+              "dc": 13,
+              "what": "Spot the covered pit and the hanging net."
+            },
+            {
+              "skill": "Dexterity save",
+              "dc": 12,
+              "what": "Leap clear of the pit. On a fail, fall in and take 1d6 bludgeoning damage."
+            },
+            {
+              "skill": "Strength or Dexterity",
+              "dc": 11,
+              "what": "Escape the net, or cut it with a blade (AC 10, 5 HP)."
+            },
+            {
+              "skill": "Animal Handling",
+              "dc": 11,
+              "what": "Toss the rats some cheese: they become your friends and follow you."
+            }
+          ],
+          "encounter": {
+            "foes": [
+              {
+                "m": "giant-rat",
+                "n": 2
+              }
+            ],
+            "note": "For 5 players add a third rat. Any food makes them stop fighting at once."
+          },
+          "next": [
+            {
+              "to": "camp",
+              "label": "Reach the kobold camp"
+            }
+          ],
+          "time": "day"
+        },
+        {
+          "id": "camp",
+          "title": "The Shrine of the Fallen Moon",
+          "backdrop": "cave",
+          "read": "The old quarry is a wide pit of pale stone, ringed with caves. In the middle, on a pile of pillows and stolen blankets, sits Old Goldie, the cheese, glowing yellow in the light of dozens of candles.\n\nA ring of small scaly kobolds kneels around it, chanting: “Moon! Moon! Moon!” In front of them, a kobold wearing a colander as a helmet raises a giant ladle. “The Moon fell from the sky, and now it is OURS!” he squeaks. “Soon it will make us glow forever!”",
+          "notes": [
+            "The kobold with the colander is Chief Yip. He truly believes the cheese is a piece of the Moon.",
+            "Ways to win without a fight: convince them the Moon wants to go home (show them the real moon tonight, or say a priest needs it); swap it for a “smaller moon” such as a mirror, a shiny shield or a lantern; or sneak the cheese out while the kobolds sing.",
+            "If a fight starts, kobolds scatter as soon as Chief Yip is hit hard."
+          ],
+          "checks": [
+            {
+              "skill": "Deception or Persuasion",
+              "dc": 13,
+              "what": "Convince Chief Yip the Moon must go back. A good story or a costume gives advantage."
+            },
+            {
+              "skill": "Religion",
+              "dc": 12,
+              "what": "Pretend to be a Moon Priest. The kobolds bow down."
+            },
+            {
+              "skill": "Stealth (whole group)",
+              "dc": 13,
+              "what": "Roll the cheese away during the chanting. Someone must also pass DC 12 Athletics to push it."
+            },
+            {
+              "skill": "Performance",
+              "dc": 12,
+              "what": "Out-chant the kobolds. They decide you are the Moon's true friends."
+            }
+          ],
+          "encounter": {
+            "foes": [
+              {
+                "m": "kobold-chief",
+                "n": 1
+              },
+              {
+                "m": "kobold",
+                "n": 4
+              }
+            ],
+            "note": "For 3 players use 3 kobolds. For 5 players use 6. Fighting is the hardest way through this scene."
+          },
+          "loot": {
+            "items": [
+              {
+                "id": "potion-healing",
+                "qty": 1
+              },
+              {
+                "id": "gear-mirror-steel",
+                "qty": 1
+              }
+            ],
+            "coins": {
+              "sp": 40,
+              "cp": 120
+            },
+            "note": "The kobolds' offerings to the Moon: spare change, a mirror and a potion."
+          },
+          "ifs": [
+            {
+              "if": "The heroes make peace with the kobolds",
+              "then": "Chief Yip asks if his tribe can come to the festival. This makes a great ending."
+            }
+          ],
+          "next": [
+            {
+              "to": "race",
+              "label": "Race back before sundown"
+            }
+          ],
+          "time": "night"
+        },
+        {
+          "id": "race",
+          "title": "The Race Against Sundown",
+          "backdrop": "mountain",
+          "read": "Old Goldie is heavy, the cart squeaks, and the sun is already low over the hills. Far below, you can see the yellow flags of Butterholm. You have about an hour to get there.\n\nThe road goes downhill, and the cheese really, really wants to roll.",
+          "notes": [
+            "This is a skill challenge: the group needs 3 successes before 3 failures, DC 12.",
+            "Each player describes how they help and picks a skill: Athletics to hold the cart, Acrobatics to chase a runaway wheel, Survival for a shortcut, Persuasion to borrow a farmer's donkey, and so on. Reward good ideas.",
+            "Success: they arrive just as the sun touches the hills. Failure: the cheese rolls through the festival gate on its own, knocks over the judges' table, and wins anyway. Both endings are fun."
+          ],
+          "checks": [
+            {
+              "skill": "Any skill the player explains",
+              "dc": 12,
+              "what": "3 successes before 3 failures."
+            }
+          ],
+          "next": [
+            {
+              "to": "finale",
+              "label": "Arrive at the festival"
+            }
+          ],
+          "time": "day"
+        },
+        {
+          "id": "finale",
+          "title": "Judging Time",
+          "backdrop": "village",
+          "read": "The whole village gasps as Old Goldie rolls back into the square. Mayor Pip faints, wakes up, and faints again from happiness. The judges taste the cheese and declare it the finest in the land, one more time.\n\nAs the stars come out, the festival goes on late into the night, and the bards are already singing a song about you. It rhymes “hero” with “brie-ro”. It is not a good song.",
+          "notes": [
+            "Mayor Pip pays 30 gold and gives each hero a medal shaped like a cheese.",
+            "If the kobolds came along, they win a prize for “best singing”.",
+            "Next adventure idea: the real Moon looks a little smaller tonight…"
+          ],
+          "loot": {
+            "items": [],
+            "coins": {
+              "gp": 30
+            },
+            "note": "The mayor's reward. (The year of free cheese doesn't fit in a bag.)"
+          },
+          "next": [],
+          "time": "night"
+        }
+      ]
+    },
+    {
+      "id": "bell",
+      "title": "Bell of the Drowned Chapel",
+      "level": "3",
+      "players": "3–5",
+      "length": "about 2–3 hours",
+      "tone": "Light spooky",
+      "pitch": "A bell rings every midnight from a chapel that sank into the sea forty years ago.",
+      "story": "Forty years ago, a storm broke the cliff below the chapel of the Tidemother, and it slid into the sea. Sister Ilsabet, the priestess, tried to ring the bell to warn the fishing boats, but the bell rope had been cut and she drowned before the warning sounded. A boy had cut the rope as a prank: that boy is now Brannoc, the village elder. Since then, her ghost rings the bell every midnight, and the fish have fled. At low tide the heroes cross to the half-sunken chapel, get past the drowned dead and a guardian, and meet Ilsabet. She can rest only if the bell gets a new rope and is rung properly at dawn. At the end, the heroes choose whether to reveal Brannoc's secret.",
+      "tips": [
+        "Spooky, not scary: keep your voice low, describe sounds and cold air, but don't make it gory.",
+        "Ilsabet is not a monster to fight. If players attack her, warn them clearly that this feels wrong.",
+        "The tide is a timer. Remind players how long they have left."
+      ],
+      "scenes": [
+        {
+          "id": "gullhaven",
+          "title": "Gullhaven",
+          "backdrop": "coast",
+          "read": "Gullhaven is a gray fishing village clinging to the cliffs. The nets hanging on the docks are empty, the boats are pulled high on the sand, and nobody smiles.\n\nAn old man with a white beard and a heavy wooden cane meets you on the docks. “I'm Brannoc, the elder here,” he says. “Every night at midnight, a bell rings out there, under the sea. Our fish have gone, our nets come back torn. People say it's the old chapel that sank when I was a boy. Please… make it stop.”",
+          "notes": [
+            "Brannoc offers 100 gold from the whole village.",
+            "Low tide is at 2 in the morning. Then a rocky path appears to the chapel islet, and stays above water for about 4 hours.",
+            "Secret: Brannoc cut the bell rope as a prank the night of the storm. He has never told anyone."
+          ],
+          "checks": [
+            {
+              "skill": "History or ask the villagers",
+              "dc": 12,
+              "what": "Learn about the chapel of the Tidemother, the storm, and Sister Ilsabet, who drowned trying to ring the bell."
+            },
+            {
+              "skill": "Insight",
+              "dc": 14,
+              "what": "Brannoc looks away whenever the bell is mentioned. He feels guilty about something."
+            },
+            {
+              "skill": "Persuasion",
+              "dc": 16,
+              "what": "Get Brannoc to admit his secret now (most groups learn it later)."
+            }
+          ],
+          "ifs": [
+            {
+              "if": "Players wait for midnight",
+              "then": "A deep, sad bell sounds from under the sea three times. Everyone feels cold."
+            }
+          ],
+          "next": [
+            {
+              "to": "crossing",
+              "label": "Cross at low tide"
+            }
+          ],
+          "time": "day"
+        },
+        {
+          "id": "crossing",
+          "title": "The Low-Tide Crossing",
+          "backdrop": "coast",
+          "read": "Under the moonlight, the sea pulls back and a slick path of black rocks appears, leading out to a small island. On it, a broken stone tower leans out of the water: the bell tower of the drowned chapel.\n\nThe rocks are covered in seaweed and shells. As you start across, some of the larger “rocks” begin to move, and claws as big as shields rise from the tide pools.",
+          "notes": [
+            "Giant crabs live in the pools along the path.",
+            "If a crab grabs someone, it tries to pull them into the water (they can still breathe, but have disadvantage on attacks)."
+          ],
+          "checks": [
+            {
+              "skill": "Acrobatics",
+              "dc": 12,
+              "what": "Cross the slippery rocks. On a fail: slip, take 1d4 bludgeoning, and land in a tide pool next to a crab."
+            },
+            {
+              "skill": "Perception",
+              "dc": 13,
+              "what": "Spot the crabs before they move."
+            },
+            {
+              "skill": "Stealth (whole group)",
+              "dc": 13,
+              "what": "Tiptoe past the crabs without a fight."
+            }
+          ],
+          "encounter": {
+            "foes": [
+              {
+                "m": "giant-crab",
+                "n": 3
+              }
+            ],
+            "note": "For 3 players use 2 crabs. For 5 players use 4."
+          },
+          "next": [
+            {
+              "to": "nave",
+              "label": "Enter the chapel"
+            }
+          ],
+          "time": "night"
+        },
+        {
+          "id": "nave",
+          "title": "The Flooded Nave",
+          "backdrop": "dungeon",
+          "read": "The chapel doors hang open. Inside, seawater fills the hall up to your waist, black and cold. Barnacles crust the wooden benches, and a pale stone statue of a woman holding a wave stands over a broken altar.\n\nThe water ripples, though there is no wind. Then shapes rise from it: sailors in rotting coats, seaweed hanging from their arms, and behind them, rattling skeletons in rusty armor.",
+          "notes": [
+            "These are sailors from the wrecked boats, and old chapel guards.",
+            "The water is difficult terrain: moving costs double.",
+            "A silver holy symbol of the Tidemother lies on the altar. Anyone holding it up makes the undead hesitate: they lose their next turn (once per fight)."
+          ],
+          "checks": [
+            {
+              "skill": "Religion",
+              "dc": 12,
+              "what": "Know that the Tidemother's symbol can turn back the restless dead."
+            },
+            {
+              "skill": "Perception",
+              "dc": 12,
+              "what": "Notice the silver symbol glinting on the altar."
+            },
+            {
+              "skill": "Investigation",
+              "dc": 12,
+              "what": "Read a brass plaque: “Sister Ilsabet, keeper of the bell.” Knowing her name matters later."
+            }
+          ],
+          "encounter": {
+            "foes": [
+              {
+                "m": "zombie",
+                "n": 2
+              },
+              {
+                "m": "skeleton",
+                "n": 2
+              }
+            ],
+            "note": "For 3 players remove one skeleton. For 5 players add one zombie."
+          },
+          "loot": {
+            "items": [
+              {
+                "id": "holy-water",
+                "qty": 2
+              },
+              {
+                "id": "gear-holy-symbol",
+                "qty": 1
+              }
+            ],
+            "coins": {
+              "gp": 25
+            },
+            "note": "The altar's offering box and the silver symbol."
+          },
+          "next": [
+            {
+              "to": "stair",
+              "label": "Climb toward the bell tower"
+            }
+          ],
+          "time": "night"
+        },
+        {
+          "id": "stair",
+          "title": "The Tower Stair",
+          "backdrop": "castle",
+          "read": "A narrow spiral stair winds up the tilted tower. Halfway up, the stair opens onto a small landing, where an empty suit of armor stands holding a long sword, like a knight on guard.\n\nAs you step onto the landing, its helmet slowly turns toward you. A hollow voice echoes from inside: “None shall pass… who do not know her name.”",
+          "notes": [
+            "This is the chapel's guardian, an animated armor.",
+            "If anyone says “Ilsabet” (from the plaque, the villagers or History), it kneels and steps aside.",
+            "If nobody knows the name, it fights. It won't follow anyone up or down the stairs past the landing."
+          ],
+          "checks": [
+            {
+              "skill": "Arcana",
+              "dc": 12,
+              "what": "Recognize animated armor: magic, not undead, and it guards a password."
+            },
+            {
+              "skill": "History",
+              "dc": 14,
+              "what": "Remember the priestess's name, if the group hasn't learned it yet."
+            }
+          ],
+          "encounter": {
+            "foes": [
+              {
+                "m": "animated-armor",
+                "n": 1
+              }
+            ],
+            "note": "Only if nobody says the name. For 5 players, give it 45 HP."
+          },
+          "next": [
+            {
+              "to": "belfry",
+              "label": "Reach the bell"
+            }
+          ],
+          "time": "night"
+        },
+        {
+          "id": "belfry",
+          "title": "Sister Ilsabet",
+          "backdrop": "graveyard",
+          "read": "At the top of the tower, a huge green bronze bell hangs from a beam. Its rope has been cut, and the frayed end sways gently.\n\nBeside it stands a woman made of pale blue light, in a priestess's robe, water dripping from her hair. She does not look angry. She looks tired. “I tried to warn them,” she whispers. “I pulled and pulled, but the rope was cut, and the bell would not ring. Every night, I try again. Please… help me finish.”",
+          "notes": [
+            "Ilsabet is a ghost, far too strong for level 3 heroes. Do NOT run her as a fight.",
+            "If attacked, she fades away, the bell booms, and everyone must pass a DC 13 Wisdom save or be frightened for 1 minute. She returns, sadder, when they calm down.",
+            "What she needs: a new rope tied to the bell (any rope works if it is blessed: a prayer with a DC 10 Religion check, or a splash of holy water), and someone to ring it at dawn.",
+            "If asked, she says someone cut the rope that night, but she doesn't know who."
+          ],
+          "checks": [
+            {
+              "skill": "Religion",
+              "dc": 10,
+              "what": "Bless a rope with a prayer to the Tidemother."
+            },
+            {
+              "skill": "Athletics",
+              "dc": 12,
+              "what": "Climb out on the beam to tie the rope to the bell."
+            },
+            {
+              "skill": "Insight",
+              "dc": 10,
+              "what": "Ilsabet only wants peace. She means no harm."
+            }
+          ],
+          "ifs": [
+            {
+              "if": "Nobody has a rope",
+              "then": "Old ship rigging on the stair works, but it needs blessing. Or someone can ring the bell by striking it with a weapon (Strength DC 15)."
+            }
+          ],
+          "next": [
+            {
+              "to": "dawn",
+              "label": "Ring the bell at dawn"
+            }
+          ],
+          "time": "night"
+        },
+        {
+          "id": "dawn",
+          "title": "Dawn",
+          "backdrop": "coast",
+          "read": "The sky turns pink over the sea. You pull the new rope, and the old bell rings out: loud, clear and bright, rolling across the water all the way to Gullhaven.\n\nSister Ilsabet closes her eyes and smiles. “Thank you,” she says, and her light drifts apart like mist in the sun. Below you, the water flashes silver: fish, thousands of them, are swimming back into the bay.",
+          "notes": [
+            "Back in the village, the fishermen cheer. Brannoc pays the 100 gold.",
+            "THE CHOICE: if the heroes learned Brannoc's secret, they decide whether to tell the village, ask him to confess himself, or keep it quiet. There is no wrong answer: let the players talk it out.",
+            "If Brannoc confesses, he weeps, and the village forgives him. If they keep the secret, he quietly gives them his old family heirloom as thanks.",
+            "Ilsabet leaves a gift on the altar: a small periapt shaped like a wave."
+          ],
+          "loot": {
+            "items": [
+              {
+                "id": "periapt-wound-closure",
+                "qty": 1
+              },
+              {
+                "id": "potion-healing",
+                "qty": 2
+              }
+            ],
+            "coins": {
+              "gp": 100
+            },
+            "note": "The village reward and Ilsabet's gift."
+          },
+          "next": [],
+          "time": "day"
+        }
+      ]
+    }
+  ]
+}
